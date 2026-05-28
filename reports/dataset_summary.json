@@ -1,0 +1,39 @@
+{
+  "dataset": "UCI Heart Disease Cleveland",
+  "rows": 303,
+  "feature_count": 13,
+  "positive_class": "target > 0",
+  "negative_class_count": 164,
+  "positive_class_count": 139,
+  "missing_values": {
+    "age": 0,
+    "trestbps": 0,
+    "chol": 0,
+    "thalach": 0,
+    "oldpeak": 0,
+    "sex": 0,
+    "cp": 0,
+    "fbs": 0,
+    "restecg": 0,
+    "exang": 0,
+    "slope": 0,
+    "ca": 4,
+    "thal": 2
+  },
+  "missing_value_deletion_summary": {
+    "full_rows": 303,
+    "complete_case_rows": 297,
+    "dropped_rows": 6,
+    "full_negative_count": 164,
+    "full_positive_count": 139,
+    "full_positive_rate": 0.45874587458745875,
+    "complete_case_negative_count": 160,
+    "complete_case_positive_count": 137,
+    "complete_case_positive_rate": 0.4612794612794613,
+    "dropped_negative_count": 4,
+    "dropped_positive_count": 2,
+    "dropped_positive_rate": 0.3333333333333333
+  },
+  "source_data": "data/raw/processed.cleveland.data",
+  "source_metadata": "data/raw/heart-disease.names"
+}
