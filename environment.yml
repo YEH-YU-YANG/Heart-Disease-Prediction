@@ -1,0 +1,14 @@
+name: heart-disease-prediction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - numpy>=2.0
+  - scikit-learn>=1.5
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - pandoc
+variables:
+  MPLCONFIGDIR: /tmp/heart-disease-prediction/matplotlib
+  XDG_CACHE_HOME: /tmp/heart-disease-prediction/cache

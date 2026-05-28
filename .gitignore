@@ -1,0 +1,61 @@
+tests/
+docs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments and local config
+.venv/
+venv/
+env/
+.conda/
+conda-env/
+.env
+.env.*
+.envrc
+*.local
+
+# Notebook and editor noise
+*.ipynb
+notebooks/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Agent and local indexing state
+AGENTS.md
+.agents/
+.codex/
+.codegraph/
+
+# Local runtime caches
+tmp/
+*.log
+*.tmp
+
+# Local-only generated model artifacts
+models/
+outputs/
+*.joblib
+*.pkl
+*.pickle
+*.onnx
